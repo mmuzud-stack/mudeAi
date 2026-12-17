@@ -134,8 +134,7 @@
 
 <script>
     const SYSTEM_PROMPT = "Ты — интеллектуальный ИИ-ассистент, работающий по принципам Claude. Отвечай глубоко, точно и структурированно. Разбивай сложные задачи на логические шаги. Пиши ясно, без лишней воды. Код всегда пиши полностью, без сокращений.";
-    const API_URL = "https://inference.ai." + "https://azure.com";
-    
+    const URL = ["https:/", "models.github.ai", "inference", "chat", "completions"].join("/");
     let chatHistory = [{ role: "system", content: SYSTEM_PROMPT }];
     const chatBox = document.getElementById('chat-box');
     const userInput = document.getElementById('user-input');
